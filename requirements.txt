@@ -1,0 +1,9 @@
+streamlit
+nltk
+scikit-learn
+pandas
+sentence-transformers
+numpy
+pypdf
+reportlab
+plotly
